@@ -16,6 +16,15 @@ coverage/
 # Local tool settings (machine-specific permissions — not for the public repo)
 .claude/
 
+# Design-tool source exports (large bundled files, not part of the app)
+App Icon.dc.html
+divvy-splash-standalone.html
+support.js
+_ds/
+
+# Netlify local state
+.netlify/
+
 # Environment files (none used today, but never let one slip into a public repo)
 .env
 .env.*

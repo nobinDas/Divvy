@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { deleteTripDeep } from '../db.js';
 import { Avatar, EmptyState, ThemeToggle } from './ui.jsx';
+import DivvyMark from './DivvyMark.jsx';
 import TripForm from './TripForm.jsx';
 
 export default function TripList({ trips, onOpen, onChanged }) {
@@ -16,9 +17,7 @@ export default function TripList({ trips, onOpen, onChanged }) {
   return (
     <div className="app-shell">
       <header className="top-bar">
-        <div className="wordmark">
-          <span className="wordmark-dot" /> Trip Splitter
-        </div>
+        <DivvyMark />
         <div className="spacer" />
         <ThemeToggle />
       </header>

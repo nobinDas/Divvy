@@ -141,16 +141,53 @@ button {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 17px;
-  font-weight: 500;
   color: var(--text);
 }
 
-.wordmark-dot {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: conic-gradient(#4285f4, #34a853, #fbbc04, #ea4335, #4285f4);
+.wordmark-logo {
+  display: block;
+  flex-shrink: 0;
+}
+
+.wordmark-text {
+  font-family: 'Archivo', var(--font);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  transform: translateY(-1px);
+}
+
+/* ---------- Launch splash ---------- */
+
+.splash-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow: hidden;
+  transition: opacity 0.28s ease;
+}
+
+.splash-overlay.leaving {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* While the splash plays, keep the real header wordmark hidden (the splash
+   lockup lands exactly on it) and let the content rise in afterwards. */
+.splashing .top-bar .wordmark {
+  visibility: hidden;
+}
+
+.content,
+.bottom-bar {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.splashing .content,
+.splashing .bottom-bar {
+  opacity: 0;
+  transform: translateY(14px);
 }
 
 /* ---------- Cards ---------- */

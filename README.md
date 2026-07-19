@@ -1,6 +1,8 @@
-# Trip Splitter
+# Divvy
 
-A local-first trip expense splitting app (a personal Splitwise-style prototype) with a **NotebookLM-inspired UI** — rounded cards, pill buttons, and pastel participant chips, in a bright light theme by default with a one-tap dark mode toggle (persisted locally). No backend, no login, no LLM: everything runs and stores locally in your browser.
+A local-first trip expense splitting app (a personal Splitwise-style prototype). NotebookLM-inspired UI — rounded cards, pill buttons, pastel participant chips — with Divvy branding: an animated launch splash that builds the split-network logo and hands off to the header wordmark. Bright light theme by default with a one-tap dark mode toggle (persisted locally).
+
+**Installable as an app (PWA)**: serve it over https, open it on your phone, and use *Share → Add to Home Screen* (iOS) or the install prompt (Android). It launches full-screen with its own icon and works fully offline — no App Store needed. All data lives in the browser's IndexedDB on the device. No backend, no login, no LLM: everything runs and stores locally in your browser.
 
 ## Run it
 
